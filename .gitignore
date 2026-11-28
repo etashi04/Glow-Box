@@ -17,3 +17,7 @@ desktop.ini
 *.log
 *.tmp
 *.bak
+
+# Rebuild output and private binary inputs
+/build/modern/
+/installer/modern/assets/
